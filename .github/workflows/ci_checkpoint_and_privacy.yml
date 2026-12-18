@@ -1,0 +1,38 @@
+name: Checkpoint Security, Zero-Data Audit & Custom Inference CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  verify-privacy-and-checkpoints:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install CPU PyTorch & scientific dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          pip install -e .
+
+      - name: Run NSRR Zero-Patient-Data & weights_only=True Checkpoint Security Gate
+        run: python scripts/audit_repo_and_checkpoints.py
+
+      - name: Verify Pretrained Checkpoints (SHA-256, Param Counts & Forward Invariants)
+        run: python evaluate_checkpoints.py --verify-only
+
+      - name: Run External User Custom EDF & Python SDK Inference Test
+        run: python examples/demo_custom_edf_inference.py
+
+      - name: Run End-to-End Synthetic Reproduction Pipeline Smoke Test
+        run: python scripts/verify_pipeline_synthetic.py

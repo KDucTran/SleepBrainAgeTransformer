@@ -1,0 +1,37 @@
+Cohort,Model,Segment_Type,Temporal_Segment,N_Subjects,SER_Mean,SER_SD
+SHHS1_Healthy_Test,V7_Full_TriModal,Ultradian_Quartile,Q1 (0-25% Early Night),492,0.7538806480441708,0.3820055028919135
+SHHS1_Healthy_Test,V7_Full_TriModal,Ultradian_Quartile,Q2 (25-50% Mid-Early),492,0.9236067217004374,0.3925388328510192
+SHHS1_Healthy_Test,V7_Full_TriModal,Ultradian_Quartile,Q3 (50-75% Mid-Late),492,0.9574897460683315,0.43982760828218614
+SHHS1_Healthy_Test,V7_Full_TriModal,Ultradian_Quartile,Q4 (75-100% Late Night),492,1.3640176357127596,0.560370137272866
+SHHS1_Healthy_Test,V7_Full_TriModal,Micro_Perturbation,Event-Free Quiescent Sleep,492,0.6083999173339621,0.19684372875644132
+SHHS1_Healthy_Test,V7_Full_TriModal,Micro_Perturbation,Respiratory/Arousal-Perturbed Sleep,492,1.0196653904912598,0.46337618471227515
+SHHS1_Healthy_Test,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q1 (0-25% Early Night),492,0.6367959838206828,0.5430359733489205
+SHHS1_Healthy_Test,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q2 (25-50% Mid-Early),492,0.7239430117227801,0.4840054548529972
+SHHS1_Healthy_Test,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q3 (50-75% Mid-Late),492,1.1292671482443621,0.6069050193781874
+SHHS1_Healthy_Test,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q4 (75-100% Late Night),492,1.508715503169865,0.7646937642869119
+SHHS1_Healthy_Test,V1_SpectraOnly_C4M1,Micro_Perturbation,Event-Free Quiescent Sleep,492,1.3348817639280472,0.37398478734291773
+SHHS1_Healthy_Test,V1_SpectraOnly_C4M1,Micro_Perturbation,Respiratory/Arousal-Perturbed Sleep,492,0.952983000344828,0.4846876415926518
+SHHS1_Unseen_Severe_OSA,V7_Full_TriModal,Ultradian_Quartile,Q1 (0-25% Early Night),759,0.6719470550517888,0.3699405106010401
+SHHS1_Unseen_Severe_OSA,V7_Full_TriModal,Ultradian_Quartile,Q2 (25-50% Mid-Early),759,0.9307968477193708,0.4209063379042498
+SHHS1_Unseen_Severe_OSA,V7_Full_TriModal,Ultradian_Quartile,Q3 (50-75% Mid-Late),759,0.9839290179402982,0.43134033852070736
+SHHS1_Unseen_Severe_OSA,V7_Full_TriModal,Ultradian_Quartile,Q4 (75-100% Late Night),759,1.4119788076209867,0.5341844906346099
+SHHS1_Unseen_Severe_OSA,V7_Full_TriModal,Micro_Perturbation,Event-Free Quiescent Sleep,759,0.7363254394478905,0.4211305386785518
+SHHS1_Unseen_Severe_OSA,V7_Full_TriModal,Micro_Perturbation,Respiratory/Arousal-Perturbed Sleep,759,0.6905982935917346,0.25690728663633633
+SHHS1_Unseen_Severe_OSA,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q1 (0-25% Early Night),759,0.6560445522473467,0.5752077059091414
+SHHS1_Unseen_Severe_OSA,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q2 (25-50% Mid-Early),759,0.7063688177607778,0.49067777189902634
+SHHS1_Unseen_Severe_OSA,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q3 (50-75% Mid-Late),759,1.1482371795811241,0.6507755006646821
+SHHS1_Unseen_Severe_OSA,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q4 (75-100% Late Night),759,1.4880259497005732,0.7890371129988245
+SHHS1_Unseen_Severe_OSA,V1_SpectraOnly_C4M1,Micro_Perturbation,Event-Free Quiescent Sleep,759,1.5338044271307816,1.8411602236867222
+SHHS1_Unseen_Severe_OSA,V1_SpectraOnly_C4M1,Micro_Perturbation,Respiratory/Arousal-Perturbed Sleep,759,1.1236103748290573,0.36876879234305665
+MESA_ZeroShot,V7_Full_TriModal,Ultradian_Quartile,Q1 (0-25% Early Night),214,0.6628848906823165,0.33492311483421283
+MESA_ZeroShot,V7_Full_TriModal,Ultradian_Quartile,Q2 (25-50% Mid-Early),214,0.8794890213283809,0.386589484366887
+MESA_ZeroShot,V7_Full_TriModal,Ultradian_Quartile,Q3 (50-75% Mid-Late),214,0.934497066897433,0.4568414283709297
+MESA_ZeroShot,V7_Full_TriModal,Ultradian_Quartile,Q4 (75-100% Late Night),214,1.5218144013094603,0.5083382074791125
+MESA_ZeroShot,V7_Full_TriModal,Micro_Perturbation,Event-Free Quiescent Sleep,214,0.6630511211918931,0.24834277441606595
+MESA_ZeroShot,V7_Full_TriModal,Micro_Perturbation,Respiratory/Arousal-Perturbed Sleep,214,0.7978308908894801,0.3703259950390615
+MESA_ZeroShot,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q1 (0-25% Early Night),214,0.6878084505555967,0.6418384821309915
+MESA_ZeroShot,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q2 (25-50% Mid-Early),214,0.7382755440835798,0.5623595944807307
+MESA_ZeroShot,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q3 (50-75% Mid-Late),214,1.363467377862714,0.7491172892367859
+MESA_ZeroShot,V1_SpectraOnly_C4M1,Ultradian_Quartile,Q4 (75-100% Late Night),214,1.2099338024900745,0.7308419975882134
+MESA_ZeroShot,V1_SpectraOnly_C4M1,Micro_Perturbation,Event-Free Quiescent Sleep,214,1.3047313886841196,0.6134623217578345
+MESA_ZeroShot,V1_SpectraOnly_C4M1,Micro_Perturbation,Respiratory/Arousal-Perturbed Sleep,214,1.1326826215101273,0.5373846827502402

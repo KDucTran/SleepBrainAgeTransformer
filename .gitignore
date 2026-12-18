@@ -1,0 +1,59 @@
+# =============================================================================
+# STRICT MEDICAL DATA & NSRR PRIVACY ISOLATION (.gitignore)
+# =============================================================================
+# Block all raw polysomnography waveforms, XML annotations, and binary tensors
+*.edf
+*.EDF
+*.rec
+*.bdf
+*.eeg
+*.xml
+*.XML
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# Block all local NSRR dataset directories, private ID vaults, and subject outputs
+private_keys/
+*private_vault*
+processed_brain_age/
+results_brain_age/
+figures_publication/
+checkpoint_eval_summary/
+SHHS Dataset/
+shhs/
+mesa/
+abc/
+PSG SleepData Datasets/
+
+# Block subject-level CSV/TSV predictions or clinical tables anywhere in repo
+*all_recordings_predictions*.csv
+*all_cohorts_brain_age_predictions*.csv
+*harmonized_brain_age_features*.csv
+*salience_subject_summary*.csv
+*ablation_test_predictions*.csv
+*wearable_vs_full_all_cohorts*.csv
+*custom_brain_age_predictions*.csv
+
+# Block ad-hoc unverified checkpoints everywhere EXCEPT audited `checkpoints/*.pt`
+*.pt
+*.pth
+*.ckpt
+!checkpoints/*.pt
+!checkpoints/CHECKPOINT_MANIFEST.json
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.DS_Store
+._*

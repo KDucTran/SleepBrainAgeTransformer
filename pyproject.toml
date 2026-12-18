@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sleep-brain-age-transformer"
+version = "1.0.0"
+description = "Single-channel sleep EEG (C4-M1) brain-age estimation, Salience Gate SER profiling, and zero-patient-data checkpoint reproduction toolkit"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+    "pandas>=1.5",
+    "torch>=2.1",
+    "scikit-learn>=1.2",
+    "matplotlib>=3.7",
+]
+
+[project.scripts]
+sleep-brain-age-predict = "predict_custom_data:main"
+sleep-brain-age-verify = "evaluate_checkpoints:main"
+
+[tool.setuptools]
+packages = ["sleep_brain_age"]
+py-modules = ["predict_custom_data", "evaluate_checkpoints"]

@@ -1,0 +1,66 @@
+{
+  "repository": "SleepBrainAgeTransformer",
+  "policy": "Zero subject-level data. Pure PyTorch weights_only=True neural parameters and aggregate 64-bin training moments.",
+  "checkpoints": [
+    {
+      "filename": "primary_locked_trimodal.pt",
+      "sha256": "47c85c233c5cb46ba23be2a0d427bb5e5230704e8d0bc476a971715889b4781d",
+      "size_bytes": 2626792,
+      "schema_version": "2.0-weights-only",
+      "variant_key": "primary_locked_trimodal",
+      "display_name": "Primary SleepBrainAgeTransformer (Leading 1,200-ep)",
+      "protocol": "primary_leading",
+      "use_stage": true,
+      "use_events": true,
+      "is_ensemble": false,
+      "seeds": [
+        42
+      ],
+      "trainable_params": 498050,
+      "val_bias_alpha": -0.39192336,
+      "val_bias_beta": 22.97140566,
+      "weights_only_verified": true,
+      "contains_patient_data": false
+    },
+    {
+      "filename": "v1_pure_c4m1_wearable.pt",
+      "sha256": "1b0990bfeccb1b327a9dc1ef8670dc6bddf07d0f9e8f18f5746747bcd8f67c41",
+      "size_bytes": 2620617,
+      "schema_version": "2.0-weights-only",
+      "variant_key": "1_pure_c4m1_wearable",
+      "display_name": "V1. Pure C4-M1 Spectra-Only (No Stage/Events)",
+      "protocol": "ablation_midpoint",
+      "use_stage": false,
+      "use_events": false,
+      "is_ensemble": false,
+      "seeds": [
+        42
+      ],
+      "trainable_params": 496770,
+      "val_bias_alpha": -0.37443416,
+      "val_bias_beta": 22.5782789,
+      "weights_only_verified": true,
+      "contains_patient_data": false
+    },
+    {
+      "filename": "v7_full_trimodal_salience.pt",
+      "sha256": "80cd8c439f6182ad9c003a7df7ec7b339d7994ce2422fb3776468200a5b53fbc",
+      "size_bytes": 2626918,
+      "schema_version": "2.0-weights-only",
+      "variant_key": "7_full_trimodal_salience",
+      "display_name": "V7. Full Tri-Modal Transformer (Salience Gate)",
+      "protocol": "ablation_midpoint",
+      "use_stage": true,
+      "use_events": true,
+      "is_ensemble": false,
+      "seeds": [
+        42
+      ],
+      "trainable_params": 498050,
+      "val_bias_alpha": -0.43176846,
+      "val_bias_beta": 25.79004629,
+      "weights_only_verified": true,
+      "contains_patient_data": false
+    }
+  ]
+}

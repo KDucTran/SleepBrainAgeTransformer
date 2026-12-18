@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Multi-seed reproducibility ($\mathrm{Mean} \pm \mathrm{SD}$ across $K = 5$ independent seeds) and $K$-seed deep ensemble performance across cohorts.}}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c}
+\toprule
+\textbf{Model / Ablation Variant} & \textbf{SHHS1 Test MAE (Ens.)} & \textbf{MESA Subset MAE (Ens.)} & \textbf{Unseen 5.2-yr Rank $r$ (Ens.)} & \textbf{Cox HR per $+5\text{ yr}$ (Ens.)} & \textbf{Stage N2 $\mathrm{SER}$} & \textbf{Wake / REM $\mathrm{SER}$} \\
+\midrule
+Primary (Step 2) & $6.12 \pm 0.10$ (5.55) & $6.26 \pm 0.32$ (5.57) & $0.476 \pm 0.024$ (0.576) & $1.101 \pm 0.014$ (1.135) & $0.45 \pm 0.77\times$ & $1.36 / 2.29\times$ \\
+V0: 40-Feat GBDT & $7.74 \pm 0.00$ (7.74) & $7.01 \pm 0.00$ (7.01) & $0.416 \pm 0.000$ (0.416) & $1.114 \pm 0.000$ (1.114) & -- & -- \\
+V1: Spectra-Only & $6.68 \pm 0.08$ (6.11) & $6.77 \pm 0.45$ (6.15) & $0.520 \pm 0.051$ (0.609) & $1.058 \pm 0.036$ (1.071) & $1.96 \pm 0.21\times$ & $0.27 / 0.47\times$ \\
+V2: Spec + Stage & $6.04 \pm 0.12$ (5.54) & $6.23 \pm 0.23$ (5.63) & $0.464 \pm 0.049$ (0.561) & $1.097 \pm 0.025$ (1.141) & $0.62 \pm 1.04\times$ & $0.97 / 2.35\times$ \\
+V3: w/o Conv1D & $6.10 \pm 0.17$ (5.57) & $6.36 \pm 0.13$ (5.82) & $0.490 \pm 0.043$ (0.581) & $1.096 \pm 0.021$ (1.127) & $1.06 \pm 1.16\times$ & $0.85 / 0.56\times$ \\
+V4: w/o PosEnc & $6.04 \pm 0.24$ (5.55) & $6.16 \pm 0.27$ (5.74) & $0.537 \pm 0.034$ (0.621) & $1.117 \pm 0.012$ (1.148) & $0.51 \pm 0.93\times$ & $0.38 / 3.65\times$ \\
+V5: w/o Self-Attn & $6.40 \pm 0.09$ (5.87) & $6.34 \pm 0.46$ (5.81) & $0.534 \pm 0.061$ (0.615) & $1.087 \pm 0.038$ (1.115) & $1.05 \pm 0.65\times$ & $0.83 / 0.54\times$ \\
+V6: Mean Pool & $6.29 \pm 0.07$ (5.87) & $6.30 \pm 0.32$ (5.68) & $0.539 \pm 0.050$ (0.612) & $1.096 \pm 0.016$ (1.122) & $1.00 \pm 0.00\times$ & $1.00 / 1.00\times$ \\
+V7: Full Salience & $6.15 \pm 0.10$ (5.70) & $6.22 \pm 0.33$ (5.71) & $0.516 \pm 0.065$ (0.612) & $1.091 \pm 0.021$ (1.128) & $0.19 \pm 0.21\times$ & $2.07 / 2.29\times$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

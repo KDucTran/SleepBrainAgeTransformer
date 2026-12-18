@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use SleepBrainAgeTransformer in your research, please cite our study."
+title: "SleepBrainAgeTransformer: Single-channel sleep electroencephalography estimates brain age across cohorts and associates with mortality and sleep apnea"
+type: software
+authors:
+  - name: "Biomedical Signal Processing and Clinical Sleep Neurophysiology Research Group"
+    affiliation: "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+license: MIT
+keywords:
+  - sleep electroencephalography
+  - brain age gap
+  - polysomnography
+  - obstructive sleep apnea
+  - survival analysis
+  - transformer
